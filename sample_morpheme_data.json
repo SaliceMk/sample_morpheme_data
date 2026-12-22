@@ -1016,124 +1016,112 @@
         "CATEGORY": "Verbal"
     },
     {
-        "WORD": "ꯅꯝꯅꯕ",
+        "WORD": "ꯃꯣꯢꯒꯤ",
         "PRE": null,
-        "ROOT": "ꯅꯝ",
+        "ROOT": "ꯃꯣꯢ",
         "NEG": null,
-        "NZR": "ꯕ",
-        "NUM": null,
-        "DET": null,
-        "CASE": "ꯅ",
-        "CAU": null,
-        "COP": null,
-        "QST": null,
-        "VERB": null,
-        "GEN": null,
-        "HON": null,
-        "DEITIC": null,
-        "REF": null,
-        "MORPHEME_ORDER": [
-            "ROOT",
-            "CASE",
-            "NZR"
-        ],
-        "MORPHEME_SEQUENCE": [
-            "ꯅꯝ",
-            "ꯅ",
-            "ꯕ"
-        ],
-        "CATEGORY": "Derived Nominal"
-    },
-    {
-        "WORD": "ꯅꯝꯅꯕꯗ",
-        "PRE": null,
-        "ROOT": "ꯅꯝ",
-        "NEG": null,
-        "NZR": "ꯕ",
-        "NUM": null,
-        "DET": "ꯗ",
-        "CASE": "ꯅ",
-        "CAU": null,
-        "COP": null,
-        "QST": null,
-        "VERB": null,
-        "GEN": null,
-        "HON": null,
-        "DEITIC": null,
-        "REF": null,
-        "MORPHEME_ORDER": [
-            "ROOT",
-            "CASE",
-            "NZR",
-            "DET"
-        ],
-        "MORPHEME_SEQUENCE": [
-            "ꯅꯝ",
-            "ꯅ",
-            "ꯕ",
-            "ꯗ"
-        ],
-        "CATEGORY": "Derived Nominal"
-    },
-    {
-        "WORD": "ꯅꯝꯅꯤꯡꯕ",
-        "PRE": null,
-        "ROOT": "ꯅꯝ",
-        "NEG": null,
-        "NZR": "ꯕ",
-        "NUM": null,
-        "DET": null,
-        "CASE": null,
-        "CAU": null,
-        "COP": null,
-        "QST": null,
-        "VERB": "ꯅꯤꯡ",
-        "GEN": null,
-        "HON": null,
-        "DEITIC": null,
-        "REF": null,
-        "MORPHEME_ORDER": [
-            "ROOT",
-            "VERB",
-            "NZR"
-        ],
-        "MORPHEME_SEQUENCE": [
-            "ꯅꯝ",
-            "ꯅꯤꯡ",
-            "ꯕ"
-        ],
-        "CATEGORY": "Derived Nominal"
-    },
-    {
-        "WORD": "ꯅꯝꯅꯤꯡꯕꯒꯤ",
-        "PRE": null,
-        "ROOT": "ꯅꯝ",
-        "NEG": null,
-        "NZR": "ꯕ",
+        "NZR": null,
         "NUM": null,
         "DET": null,
         "CASE": "ꯒꯤ",
         "CAU": null,
         "COP": null,
         "QST": null,
-        "VERB": "ꯅꯤꯡ",
+        "VERB": null,
         "GEN": null,
         "HON": null,
         "DEITIC": null,
         "REF": null,
         "MORPHEME_ORDER": [
             "ROOT",
-            "VERB",
-            "NZR",
             "CASE"
         ],
         "MORPHEME_SEQUENCE": [
-            "ꯅꯝ",
-            "ꯅꯤꯡ",
-            "ꯕ",
+            "ꯃꯣꯢ",
             "ꯒꯤ"
         ],
-        "CATEGORY": "Derived Nominal"
+        "CATEGORY": "Nominal"
+    },
+    {
+        "WORD": "ꯃꯅꯤꯕꯨ",
+        "PRE": null,
+        "ROOT": "ꯃꯅꯤ",
+        "NEG": null,
+        "NZR": null,
+        "NUM": null,
+        "DET": null,
+        "CASE": "ꯕꯨ",
+        "CAU": null,
+        "COP": null,
+        "QST": null,
+        "VERB": null,
+        "GEN": null,
+        "HON": null,
+        "DEITIC": null,
+        "REF": null,
+        "MORPHEME_ORDER": [
+            "ROOT",
+            "CASE"
+        ],
+        "MORPHEME_SEQUENCE": [
+            "ꯃꯅꯤ",
+            "ꯕꯨ"
+        ],
+        "CATEGORY": "Nominal"
+    },
+    {
+        "WORD": "ꯃꯆꯥꯁꯦ",
+        "PRE": null,
+        "ROOT": "ꯃꯆꯥ",
+        "NEG": null,
+        "NZR": null,
+        "NUM": null,
+        "DET": "ꯁꯦ",
+        "CASE": null,
+        "CAU": null,
+        "COP": null,
+        "QST": null,
+        "VERB": null,
+        "GEN": null,
+        "HON": null,
+        "DEITIC": null,
+        "REF": null,
+        "MORPHEME_ORDER": [
+            "ROOT",
+            "DET"
+        ],
+        "MORPHEME_SEQUENCE": [
+            "ꯃꯆꯥ",
+            "ꯁꯦ"
+        ],
+        "CATEGORY": "Nominal"
+    },
+    {
+        "WORD": "ꯅꯣꯡꯇ",
+        "PRE": null,
+        "ROOT": "ꯅꯣꯡ",
+        "NEG": null,
+        "NZR": null,
+        "NUM": null,
+        "DET": "ꯇ",
+        "CASE": null,
+        "CAU": null,
+        "COP": null,
+        "QST": null,
+        "VERB": null,
+        "GEN": null,
+        "HON": null,
+        "DEITIC": null,
+        "REF": null,
+        "MORPHEME_ORDER": [
+            "ROOT",
+            "DET"
+        ],
+        "MORPHEME_SEQUENCE": [
+            "ꯅꯣꯡ",
+            "ꯇ"
+        ],
+        "CATEGORY": "Nominal"
     },
     {
         "WORD": "ꯅꯝꯅꯤꯡꯗ꯭ꯔꯦ",
